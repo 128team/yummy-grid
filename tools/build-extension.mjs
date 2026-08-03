@@ -198,7 +198,10 @@ export function buildManifest(meta, base, target) {
     contentScripts.push({
       matches,
       js: [cfg.bridge],
-      run_at: "document_idle",
+      // document_start, not idle: the bridge marks the page as "this is the
+      // extension, not the userscript", and content.js reads that mark while
+      // building its menu at document_end — which happens earlier than idle.
+      run_at: "document_start",
       all_frames: false,
       world: "ISOLATED",
     });
