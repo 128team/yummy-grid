@@ -1,0 +1,17 @@
+{
+  "//": "Shared 128team assets. They live in their own repo so logos and icons don't breed a copy per project.",
+  "repo": "https://github.com/128team/assets",
+
+  "//local": "Neighbouring clone — tried first: works offline and is always current.",
+  "local": "../assets",
+
+  "//cdn": "Fallback for machines without the clone (CI, someone else's laptop). jsDelivr serves the main branch.",
+  "cdn": "https://cdn.jsdelivr.net/gh/128team/assets@main",
+
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

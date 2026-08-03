@@ -1,0 +1,21 @@
+{
+  "__build": {
+    "bridge": "bridge.js",
+    "minimum_chrome_version": "111",
+    "gecko": {
+      "id": "yummy-grid@128team.github.io",
+      "strict_min_version": "128.0"
+    }
+  },
+
+  "name": "YummyAnime — Grid View",
+  "short_name": "Yummy Grid",
+  "description": "Poster grid for your anime list on YummyAnime profile pages",
+  "homepage_url": "https://github.com/128team/yummy-grid",
+
+
+  "action": {
+    "default_title": "YummyAnime Grid View",
+    "default_popup": "popup.html"
+  }
+}

@@ -1,0 +1,141 @@
+/* Popup tokens. Values lifted straight from the script's own palette, so the
+   extension and the grid on the page read as one product instead of two
+   things that met once at a conference. */
+:root {
+  --c-bg: #1b2028;
+  --c-bg-soft: #111820;
+  --c-border: #2e3d4d;
+  --c-text: #d0d8e2;
+  --c-text-dim: #7d8b99;
+  --c-text-faint: #5a7a8a;
+  --c-accent: #7ab8e0;
+  --c-ok: #4ecb71;
+  --c-ok-bg: rgba(78, 203, 113, 0.12);
+  --c-off: #7d8b99;
+  --c-off-bg: rgba(125, 139, 153, 0.12);
+
+  --font-body: "Open Sans", "Segoe UI", Arial, sans-serif;
+  --fs-sm: 0.6875rem;
+  --fs-md: 0.75rem;
+  --fs-lg: 0.875rem;
+
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --radius: 0.5rem;
+}
+
+body {
+  width: 17.5rem;
+  margin: 0;
+  padding: var(--sp-4);
+  background: var(--c-bg);
+  color: var(--c-text);
+  font-family: var(--font-body);
+  font-size: var(--fs-md);
+  line-height: 1.45;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-3);
+}
+
+.head img {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius);
+  /* hairline border — the one place where 1px beats rem */
+  border: 1px solid var(--c-border);
+}
+
+.name {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+}
+
+.ver {
+  font-size: var(--fs-sm);
+  color: var(--c-text-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius);
+  font-size: var(--fs-md);
+  background: var(--c-off-bg);
+  color: var(--c-off);
+}
+
+.status .dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.status.on {
+  background: var(--c-ok-bg);
+  color: var(--c-ok);
+}
+
+.hint {
+  margin: var(--sp-3) 0 0;
+  padding: var(--sp-3);
+  background: var(--c-bg-soft);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+  color: var(--c-text-dim);
+  font-size: var(--fs-md);
+}
+
+.title {
+  margin: var(--sp-4) 0 var(--sp-1);
+  font-size: var(--fs-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.075rem;
+  color: var(--c-text-faint);
+}
+
+.sites {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--fs-md);
+  color: var(--c-text-dim);
+}
+
+.sites li::before {
+  content: "·";
+  margin-right: var(--sp-2);
+  color: var(--c-text-faint);
+}
+
+.foot {
+  margin-top: var(--sp-4);
+  padding-top: var(--sp-2);
+  border-top: 1px solid var(--c-border);
+  font-size: var(--fs-sm);
+}
+
+.foot a {
+  color: var(--c-accent);
+  text-decoration: none;
+}
+
+.foot a:hover {
+  text-decoration: underline;
+}
+
+.foot .sep {
+  color: var(--c-text-faint);
+  margin: 0 var(--sp-2);
+}

@@ -1,0 +1,14 @@
+{
+  "name": "yummy-grid",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "YummyAnime Grid View — poster grid for your anime list on YummyAnime profile pages",
+  "license": "GPL-3.0-or-later",
+  "repository": "https://github.com/128team/yummy-grid",
+  "scripts": {
+    "build": "node tools/build-extension.mjs",
+    "build:zip": "node tools/build-extension.mjs --zip",
+    "test": "node --test tools/build-extension.test.mjs"
+  }
+}
