@@ -35,7 +35,7 @@ const text = document.getElementById("status-text");
 api.tabs.query({ active: true, currentWindow: true }, function (tabs) {
   const tab = tabs && tabs[0];
   if (!tab) {
-    text.textContent = "No active tab";
+    text.textContent = "Нет активной вкладки";
     return;
   }
   api.tabs.sendMessage(tab.id, { type: "ym-status" }, function (res) {
@@ -43,6 +43,6 @@ api.tabs.query({ active: true, currentWindow: true }, function (tabs) {
     // already open when the extension was installed or reloaded
     const running = !api.runtime.lastError && !!res;
     box.classList.toggle("on", running);
-    text.textContent = running ? "Running on this tab" : "Not active on this site";
+    text.textContent = running ? "Работает на этой вкладке" : "На этом сайте не активно";
   });
 });
