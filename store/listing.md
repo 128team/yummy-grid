@@ -147,3 +147,21 @@ https://github.com/128team/yummy-grid/blob/main/PRIVACY.md
 ```
 
 The repository has to be **public** for this to resolve.
+
+---
+
+## Submission log
+
+| | |
+| --- | --- |
+| Item ID | `mbdpicddhfdjkghphheclkkmkfccdmhg` |
+| Store URL | `https://chromewebstore.google.com/detail/mbdpicddhfdjkghphheclkkmkfccdmhg` — redirects to the canonical slug once live |
+| First submitted | 3 August 2026, version 1.8.3 |
+
+Every update goes through review again, but the published version keeps serving
+users while it does, and survives a rejection untouched. The version number has
+to increase each time — the builder validates the format, not the ordering.
+
+Urgent fixes reach Tampermonkey users the moment tm_scripts is pushed, with no
+review in the way. That is the whole point of keeping content.js identical
+between the two.
