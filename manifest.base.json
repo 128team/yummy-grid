@@ -4,7 +4,10 @@
     "minimum_chrome_version": "111",
     "gecko": {
       "id": "yummy-grid@128team.github.io",
-      "strict_min_version": "128.0"
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
     }
   },
 
