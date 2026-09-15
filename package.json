@@ -7,6 +7,7 @@
   "license": "GPL-3.0-or-later",
   "repository": "https://github.com/128team/yummy-grid",
   "scripts": {
+    "dev": "node tools/dev-server.mjs",
     "build": "node tools/build-extension.mjs",
     "build:zip": "node tools/build-extension.mjs --zip",
     "test": "node --test tools/build-extension.test.mjs"
