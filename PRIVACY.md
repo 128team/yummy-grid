@@ -23,7 +23,7 @@ _Обновлено: 10 декабря 2026_
 | Ключ | Что в нём |
 | --- | --- |
 | `ymg` | включён ли грид |
-| `ymg-cols` | сколько колонок вы выбрали |
+| `ymg-cols` | какой размер карточек вы выбрали |
 | `ymg-fab-x`, `ymg-fab-y` | куда вы перетащили кнопку меню |
 | `ymg-sidebar` | скрыт ли боковой блок сайта |
 | `ymg-player` | включена ли передача видео в 128 Player |
@@ -88,7 +88,7 @@ browser.
 that is enforced by the browser from the manifest, not by us.
 
 **What it stores**, in the site's own `localStorage` and `sessionStorage`:
-whether the grid is on (`ymg`), the column count (`ymg-cols`), where you dragged
+whether the grid is on (`ymg`), the card size (`ymg-cols`), where you dragged
 the menu button (`ymg-fab-x`, `ymg-fab-y`), whether the site's sidebar is hidden
 (`ymg-sidebar`), whether video is handed to 128 Player (`ymg-player`), your
 scroll position so returning from a card puts you back (`ymg-scroll-…`, the key

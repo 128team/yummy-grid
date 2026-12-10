@@ -1,8 +1,8 @@
 # YummyAnime — Grid View
 
 Replaces the default anime list on [YummyAnime](https://ru.yummy-ani.me/) profile
-pages with a responsive grid of large posters. Column count, sidebar hiding, and
-scroll position restored when you come back from an anime card.
+pages with a responsive grid of large posters. Four card sizes, sidebar hiding,
+and scroll position restored when you come back from an anime card.
 
 Browser extension for Chrome, Edge, Firefox and Safari. The same feature also
 exists as a Tampermonkey userscript in

@@ -38,10 +38,10 @@ editing `manifest.base.json`, rebuilding and uploading the zip again.
 ЧТО УМЕЕТ
 
 • Сетка постеров вместо списка, на любой из вкладок профиля
-• Три, четыре, пять или шесть колонок — как удобнее
+• Четыре размера карточек — от крупных до мелких
 • Оценка, рейтинг и статус прямо на карточке
 • Сколько серий вышло из скольки — подтягивается с самого сайта
-• Боковую панель сайта можно убрать и отдать место постерам
+• Боковую панель сайта можно убрать и отдать место плееру
 • Возвращает на то же место, откуда вы ушли смотреть карточку
 • Кнопку меню можно перетащить куда угодно
 
@@ -82,10 +82,19 @@ The store icon is 96×96 of artwork inside a 128×128 canvas with 16px of
 transparent padding a side — the package icons, which bleed to the edges, do not
 satisfy this.
 
-The screenshots that actually sell this one can only be taken from a logged-in
-profile: the grid itself at 4 and at 6 columns, and the menu open. Shoot at
-exactly 1280×800: DevTools → device toolbar (Ctrl+Shift+M) → Responsive →
-1280 × 800 → screenshot from the ⋮ menu.
+Current set, in upload order:
+
+1. `screenshot-1-grid-1280x800.png` — the grid at 6x with the menu open.
+2. `screenshot-2-sizes-1280x800.png` — the same profile at 3x next to 6x.
+
+The site's own UI in them is real: a profile page at 1280×800, device pixel
+ratio 2, with content.js injected. Anything personal is masked before the shot:
+covers become gradients, titles become placeholder bars, and the profile header
+with the nickname is scrolled out of frame. Seasonal decorations (garland,
+falling snow, snowflake backgrounds, the hat on the logo) are hidden too, so the
+listing does not look dated in July. A logged-out visit is enough, as long as
+the profile's lists are public for the moment of the shot. The popup is not
+shown: it is a status window and sells nothing.
 
 ### Additional fields
 
@@ -106,8 +115,8 @@ Both text fields are limited to **1000 characters**.
 
 ```
 YummyAnime Grid View has one purpose: to replace the list of anime on a
-YummyAnime profile page with a grid of posters, and to let the reader choose how
-many columns that grid has.
+YummyAnime profile page with a grid of posters, and to let the reader choose
+how large the cards in that grid are.
 ```
 
 ### Permission justification — host access
@@ -140,7 +149,7 @@ Tick **nothing**, then confirm all three certifications:
 - data is not used or transferred for purposes unrelated to the single purpose
 - data is not used or transferred to determine creditworthiness or for lending
 
-Everything the extension saves — grid on/off, column count, button position,
+Everything the extension saves — grid on/off, card size, button position,
 sidebar state, scroll position, episode-count cache — is written to the site's
 own storage, never transmitted. It is all listed in the privacy policy.
 
@@ -161,6 +170,7 @@ The repository has to be **public** for this to resolve.
 | Item ID | `mbdpicddhfdjkghphheclkkmkfccdmhg` |
 | Store URL | `https://chromewebstore.google.com/detail/mbdpicddhfdjkghphheclkkmkfccdmhg` — redirects to the canonical slug once live |
 | First submitted | 3 August 2026, version 1.8.3 |
+| Last submitted | 10 December 2026, version 1.9.4: the yummy-ani.me domain, new graphics |
 
 Every update goes through review again, but the published version keeps serving
 users while it does, and survives a rejection untouched. The version number has
