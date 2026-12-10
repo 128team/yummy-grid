@@ -31,6 +31,11 @@ editing `manifest.base.json`, rebuilding and uploading the zip again.
 
 ### Detailed description
 
+Never list the domains here. A plain run of host names reads as keyword
+stuffing to the automated review: 1.9.4 was rejected for exactly that
+("Yellow Argon", 10 December 2026). Users see the hosts in the install
+prompt anyway, and the privacy tab justification is where they belong.
+
 ```
 Список аниме в профиле YummyAnime — это строчки. Много строчек. Расширение
 заменяет их сеткой крупных постеров, по которой видно всё сразу.
@@ -45,10 +50,10 @@ editing `manifest.base.json`, rebuilding and uploading the zip again.
 • Возвращает на то же место, откуда вы ушли смотреть карточку
 • Кнопку меню можно перетащить куда угодно
 
-РАБОТАЕТ НА
+ГДЕ РАБОТАЕТ
 
-yummy-ani.me, ru.yummy-ani.me и old.yummy-ani.me, а также на старом домене
-сайта: yummyani.me, ru.yummyani.me и old.yummyani.me. Больше нигде не запускается.
+Только на сайте YummyAnime: на новой и на старой версии сайта, по нынешнему
+адресу и по прежнему. Больше нигде не запускается.
 
 ВМЕСТЕ С 128 PLAYER
 
@@ -170,7 +175,8 @@ The repository has to be **public** for this to resolve.
 | Item ID | `mbdpicddhfdjkghphheclkkmkfccdmhg` |
 | Store URL | `https://chromewebstore.google.com/detail/mbdpicddhfdjkghphheclkkmkfccdmhg` — redirects to the canonical slug once live |
 | First submitted | 3 August 2026, version 1.8.3 |
-| Last submitted | 10 December 2026, version 1.9.4: the yummy-ani.me domain, new graphics |
+| Rejected | 10 December 2026, version 1.9.4: "Yellow Argon", the domain list in the description read as keyword stuffing |
+| Last submitted | 10 December 2026, version 1.9.4 again, description without the domain list |
 
 Every update goes through review again, but the published version keeps serving
 users while it does, and survives a rejection untouched. The version number has
