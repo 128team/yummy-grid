@@ -141,5 +141,5 @@ server.listen(PORT, "127.0.0.1", () => {
   console.log(`  обёртка:   ${WRAPPER}`);
   console.log(`             ставится в Tampermonkey один раз, содержимое в буфер:`);
   console.log(`             Get-Content tools\yummy-grid.dev.user.js -Raw | Set-Clipboard`);
-  console.log(`Сохрани content.js — вкладка с yummyani.me перезагрузится сама. Ctrl+C для выхода.`);
+  console.log(`Сохрани content.js — вкладка с yummy-ani.me перезагрузится сама. Ctrl+C для выхода.`);
 });

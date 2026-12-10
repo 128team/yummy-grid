@@ -1,6 +1,6 @@
 # YummyAnime — Grid View
 
-Replaces the default anime list on [YummyAnime](https://yummyani.me/) profile
+Replaces the default anime list on [YummyAnime](https://ru.yummy-ani.me/) profile
 pages with a responsive grid of large posters. Column count, sidebar hiding, and
 scroll position restored when you come back from an anime card.
 

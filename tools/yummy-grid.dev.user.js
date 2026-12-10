@@ -4,6 +4,9 @@
 // @version      1.0.0
 // @description  Тянет content.js с локального dev-сервера и перезагружает вкладку при сохранении
 // @author       d08
+// @match        https://ru.yummy-ani.me/*
+// @match        https://yummy-ani.me/*
+// @match        https://old.yummy-ani.me/*
 // @match        https://ru.yummyani.me/*
 // @match        https://yummyani.me/*
 // @match        https://old.yummyani.me/*

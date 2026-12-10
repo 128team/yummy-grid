@@ -6,8 +6,9 @@ reviewer who finds a mismatch will reject the item.
 
 Upload `dist/yummy-grid-<version>-chrome.zip` from `npm run build:zip`.
 
-Unlike 128 Player this one asks for three hosts and nothing else, so there is no
-broad-permission warning and the review should be an ordinary one.
+Unlike 128 Player this one asks for six hosts (one site on two domains) and
+nothing else, so there is no broad-permission warning and the review should be
+an ordinary one.
 
 ---
 
@@ -46,7 +47,8 @@ editing `manifest.base.json`, rebuilding and uploading the zip again.
 
 РАБОТАЕТ НА
 
-yummyani.me, ru.yummyani.me и old.yummyani.me. Больше нигде не запускается.
+yummy-ani.me, ru.yummy-ani.me и old.yummy-ani.me, а также на старом домене
+сайта: yummyani.me, ru.yummyani.me и old.yummyani.me. Больше нигде не запускается.
 
 ВМЕСТЕ С 128 PLAYER
 
@@ -111,10 +113,12 @@ many columns that grid has.
 ### Permission justification — host access
 
 ```
-The extension runs on yummyani.me, ru.yummyani.me and old.yummyani.me and
-nowhere else. Those three hosts are the site it rearranges: the same service on
-its main, regional and legacy domains, and a user's profile may be on any of
-them.
+The extension runs on yummy-ani.me, ru.yummy-ani.me and old.yummy-ani.me, and
+on the same site's former domain yummyani.me, ru.yummyani.me and
+old.yummyani.me, and nowhere else. Those six hosts are the one site it
+rearranges: the same service on its main, regional and legacy subdomains, on
+the current domain and on the previous one it moved from, which still serves
+the same pages. A user's profile may be on any of them.
 
 Access is used to read the anime list already on the page and re-render it as a
 grid, and to ask that same site's public API how many episodes have aired so the

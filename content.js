@@ -1,12 +1,15 @@
 // ==UserScript==
 // @name         YummyAnime - Grid View
 // @namespace    https://github.com/128team/tm_scripts
-// @version      1.9.3
+// @version      1.9.4
 // @description  Сетка постеров аниме на странице профиля
 // @author       d08
 // @supportURL   https://github.com/128team/tm_scripts/issues
 // @updateURL    https://raw.githubusercontent.com/128team/tm_scripts/main/yummy-grid/yummy-grid.user.js
 // @downloadURL  https://raw.githubusercontent.com/128team/tm_scripts/main/yummy-grid/yummy-grid.user.js
+// @match        https://ru.yummy-ani.me/*
+// @match        https://yummy-ani.me/*
+// @match        https://old.yummy-ani.me/*
 // @match        https://ru.yummyani.me/*
 // @match        https://yummyani.me/*
 // @match        https://old.yummyani.me/*
@@ -20,7 +23,10 @@
   "use strict";
 
   // не yummy — выходим
-  var isYummy = /yummyani\.me$/.test(location.hostname);
+  // дефис в регулярке опциональный: сайт съехал на новый домен, но старый
+  // yummyani.me еще живет зеркалом, и если его выкинуть, люди со старыми
+  // закладками проебут сетку и даже не поймут почему
+  var isYummy = /yummy-?ani\.me$/.test(location.hostname);
   if (!isYummy) return;
 
   //  CSS - 70 строк !important-ада, потому что сайт тоже любит !important
@@ -1369,8 +1375,12 @@
     // пути тайтлов/каталога на обеих версиях совпадают (/catalog/item/...),
     // поэтому переносим текущий pathname+search как есть.
     // localStorage у поддоменов раздельный — настройки грида не переезжают.
-    const isOldSite = location.hostname === "old.yummyani.me";
-    const siteTargetHost = isOldSite ? "ru.yummyani.me" : "old.yummyani.me";
+    // базовый домен берем с текущего хоста, а не хардкодим: сайт уже раз
+    // переезжал, и с захардкоженным хостом переключалка молча кидала бы
+    // человека с нового домена на старое зеркало, а это хуйня на ровном месте
+    const isOldSite = location.hostname.indexOf("old.") === 0;
+    const siteBaseHost = location.hostname.replace(/^(ru|old)\./, "");
+    const siteTargetHost = (isOldSite ? "ru." : "old.") + siteBaseHost;
     const siteRow = document.createElement("div");
     siteRow.className = "ym-menu-item";
     const siteLbl = document.createElement("span");

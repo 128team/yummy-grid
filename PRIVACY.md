@@ -1,6 +1,6 @@
 # Политика конфиденциальности — YummyAnime Grid View
 
-_Обновлено: 3 августа 2026_
+_Обновлено: 10 декабря 2026_
 
 ## Коротко
 
@@ -10,9 +10,10 @@ _Обновлено: 3 августа 2026_
 
 ## Где расширение работает
 
-Только на `yummyani.me`, `ru.yummyani.me` и `old.yummyani.me`. На любом другом
-сайте оно не запускается вообще — это прописано в манифесте и проверяется
-браузером, а не нами.
+Только на `yummy-ani.me`, `ru.yummy-ani.me` и `old.yummy-ani.me`, а также на
+старом домене сайта: `yummyani.me`, `ru.yummyani.me` и `old.yummyani.me`. На
+любом другом сайте оно не запускается вообще — это прописано в манифесте и
+проверяется браузером, а не нами.
 
 ## Что расширение хранит
 
@@ -75,15 +76,16 @@ GET https://<тот же сайт>/api/anime/<адрес-аниме>
 
 # Privacy Policy — YummyAnime Grid View (English)
 
-_Last updated: 3 August 2026_
+_Last updated: 10 December 2026_
 
 **Short version.** No data collection, no analytics, no third-party servers, no
 telemetry, no accounts, no advertising. Everything it remembers stays in your
 browser.
 
-**Where it runs.** Only on `yummyani.me`, `ru.yummyani.me` and
-`old.yummyani.me`. Anywhere else it does not run at all — that is enforced by
-the browser from the manifest, not by us.
+**Where it runs.** Only on `yummy-ani.me`, `ru.yummy-ani.me` and
+`old.yummy-ani.me`, plus the site's former domain: `yummyani.me`,
+`ru.yummyani.me` and `old.yummyani.me`. Anywhere else it does not run at all —
+that is enforced by the browser from the manifest, not by us.
 
 **What it stores**, in the site's own `localStorage` and `sessionStorage`:
 whether the grid is on (`ymg`), the column count (`ymg-cols`), where you dragged
